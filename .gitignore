@@ -1,0 +1,11 @@
+.DS_Store
+
+# Projet STM32CubeIDE : on versionne .project, .cproject, .launch, .ld, startup, syscalls...
+# mais pas les sorties de compilation ni les fichiers propres à chaque machine
+STM32CubeIDE/Debug/
+STM32CubeIDE/Release/
+STM32CubeIDE/.osx.project
+STM32CubeIDE/.settings/language.settings.xml
+
+Utilities/sequencer/html
+Utilities/PC_Software
